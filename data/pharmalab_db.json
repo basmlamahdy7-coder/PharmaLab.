@@ -1,0 +1,73 @@
+{
+  "users": [
+    {
+      "id": "STU-2026-1042",
+      "name": "Sara Al-Mansoor",
+      "email": "sara.pharm@university.edu",
+      "password": "demo",
+      "year": "3rd Year Pharmacy",
+      "isDemo": true,
+      "createdAt": "2026-12-17T11:54:39.232Z"
+    }
+  ],
+  "attempts": [
+    {
+      "experimentId": "exp-weighing",
+      "experimentName": "Powder Weighing (Analytical Balance)",
+      "category": "Pharmaceutical Measurement",
+      "date": "2026-12-22",
+      "startTime": "11:36:34 AM",
+      "completionTime": "11:36:45 AM",
+      "durationSeconds": 11,
+      "finalResult": "Measured 2.50 g (Target: 2.50 g ±0.05 g)",
+      "score": 100,
+      "mistakes": 0,
+      "mistakeLog": [],
+      "status": "Completed",
+      "feedback": "Flawless procedural execution with zero validation errors.",
+      "userId": "STU-2026-1042",
+      "id": "ATT-1797932205812"
+    },
+    {
+      "experimentId": "exp-weighing",
+      "experimentName": "Powder Weighing (Analytical Balance)",
+      "category": "Pharmaceutical Measurement",
+      "date": "2026-12-22",
+      "startTime": "12:03:59 PM",
+      "completionTime": "12:04:32 PM",
+      "durationSeconds": 33,
+      "finalResult": "Measured 2.50 g (Target: 2.50 g ±0.05 g)",
+      "score": 80,
+      "mistakes": 2,
+      "mistakeLog": [
+        "Select the powder container first.",
+        "Select the powder container first."
+      ],
+      "status": "Completed",
+      "feedback": "Completed with 2 procedural error(s). Review feedback logs to refine aseptic/analytical technique.",
+      "userId": "STU-2026-1042",
+      "id": "ATT-1797933872392"
+    },
+    {
+      "experimentId": "exp-weighing",
+      "experimentName": "Powder Weighing (Analytical Balance)",
+      "category": "Pharmaceutical Measurement",
+      "date": "2026-12-22",
+      "startTime": "12:14:12 PM",
+      "completionTime": "12:14:30 PM",
+      "durationSeconds": 17,
+      "finalResult": "Measured 2.50 g (Target: 2.50 g ±0.05 g)",
+      "score": 100,
+      "mistakes": 0,
+      "mistakeLog": [],
+      "status": "Completed",
+      "feedback": "Flawless procedural execution with zero validation errors.",
+      "userId": "STU-2026-1042",
+      "id": "ATT-1797934470119"
+    }
+  ],
+  "quizResults": {},
+  "labTimeSeconds": {
+    "STU-2026-1042": 5435
+  }
+}
